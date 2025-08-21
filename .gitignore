@@ -1,0 +1,193 @@
+# =====================================================
+# GITIGNORE PARA PROYECTO SPRING BOOT
+# =====================================================
+
+# =====================================================
+# MAVEN
+# =====================================================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# =====================================================
+# IDE - ECLIPSE
+# =====================================================
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+*.swp
+*.swo
+*~
+.classpath
+.project
+.settings/
+.metadata/
+bin/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+
+# =====================================================
+# IDE - INTELLIJ IDEA
+# =====================================================
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# =====================================================
+# IDE - NETBEANS
+# =====================================================
+nbproject/
+nbactions.xml
+nb-configuration.xml
+
+# =====================================================
+# IDE - VS CODE
+# =====================================================
+.vscode/
+*.code-workspace
+
+# =====================================================
+# SPRING BOOT
+# =====================================================
+*.pid
+*.pid.lock
+application-*.properties
+application-*.yml
+application-*.yaml
+
+# =====================================================
+# LOGS
+# =====================================================
+*.log
+logs/
+log/
+
+# =====================================================
+# TEMPORARY FILES
+# =====================================================
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# =====================================================
+# OS SPECIFIC
+# =====================================================
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# =====================================================
+# BUILD TOOLS
+# =====================================================
+# Maven
+apache-maven-*/
+mvn
+mvnw.cmd
+
+# Gradle
+.gradle/
+build/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# =====================================================
+# TESTING & COVERAGE
+# =====================================================
+# JaCoCo
+jacoco.exec
+*.exec
+coverage/
+coverage-reports/
+
+# =====================================================
+# DATABASE
+# =====================================================
+*.db
+*.sqlite
+*.sqlite3
+*.h2.db
+
+# =====================================================
+# ENVIRONMENT & CONFIGURATION
+# =====================================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+config/
+!src/main/resources/config/
+
+# =====================================================
+# CUSTOM SCRIPTS & TOOLS
+# =====================================================
+jacoco.xml
+run-coverage.sh
+run-coverage.bat
+
+# =====================================================
+# PACKAGE FILES
+# =====================================================
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# =====================================================
+# BACKUP FILES
+# =====================================================
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+
+# =====================================================
+# COMPILED CLASSES
+# =====================================================
+*.class
+*.jar
+*.war
+
+# =====================================================
+# DEPENDENCIES
+# =====================================================
+node_modules/
+vendor/

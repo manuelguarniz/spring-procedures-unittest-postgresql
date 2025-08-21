@@ -1,0 +1,43 @@
+# Archivo de exclusión para JaCoCo
+# Este archivo lista las clases que deben ser excluidas del análisis de cobertura
+
+# Clases principales de la aplicación
+**/Application.class
+
+# DTOs (solo contienen getters/setters)
+**/dto/**
+
+# Entidades JPA (solo contienen getters/setters y anotaciones)
+**/entity/**
+
+# Clases de configuración
+**/config/**
+
+# Clases de utilidad
+**/util/**
+
+# Clases de test
+**/*Test.class
+**/*Tests.class
+**/test/**
+
+# Clases generadas automáticamente
+**/generated/**
+**/build/**
+
+# Archivos de configuración
+**/*.properties
+**/*.xml
+**/*.yml
+**/*.yaml
+
+# Archivos de recursos
+**/resources/**
+**/static/**
+**/templates/**
+
+# Comentarios adicionales:
+# - Los DTOs y entidades se excluyen porque solo contienen getters/setters
+# - Las clases de configuración se excluyen porque son principalmente anotaciones
+# - Los tests se excluyen por definición
+# - Los recursos estáticos no son código Java

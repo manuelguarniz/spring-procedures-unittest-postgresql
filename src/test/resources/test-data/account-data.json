@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "idClient": 1,
+    "accountNumber": "ACC001",
+    "currentAmount": 1500.50,
+    "createdAt": "2024-01-15T10:45:00"
+  },
+  {
+    "id": 2,
+    "idClient": 1,
+    "accountNumber": "ACC002",
+    "currentAmount": 2300.75,
+    "createdAt": "2024-01-16T11:00:00"
+  },
+  {
+    "id": 3,
+    "idClient": 2,
+    "accountNumber": "ACC003",
+    "currentAmount": 500.00,
+    "createdAt": "2024-01-16T15:30:00"
+  },
+  {
+    "id": 4,
+    "idClient": 3,
+    "accountNumber": "ACC004",
+    "currentAmount": 3200.25,
+    "createdAt": "2024-01-17T09:30:00"
+  }
+]

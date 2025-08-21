@@ -1,0 +1,7 @@
+@baseUrl = http://localhost:8080
+
+### Get client with accounts
+GET {{baseUrl}}/api/clients/25445671/accounts
+
+### Health check
+GET {{baseUrl}}/api/health
